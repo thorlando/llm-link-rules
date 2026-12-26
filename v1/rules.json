@@ -1,0 +1,348 @@
+{
+  "claude" : {
+    "live" : {
+      "busy" : [
+        "busy"
+      ],
+      "cwd" : "cwd",
+      "open" : [
+        "busy",
+        "idle",
+        "shell"
+      ],
+      "pid" : "pid",
+      "session" : "sessionId",
+      "since" : [
+        "statusUpdatedAt",
+        "updatedAt"
+      ],
+      "status" : "status",
+      "waitingFor" : "waitingFor"
+    },
+    "messages" : {
+      "agentID" : "agentId",
+      "apiError" : "isApiErrorMessage",
+      "attachmentBody" : "attachment",
+      "blockType" : "type",
+      "cacheCreation" : "cache_creation_input_tokens",
+      "cacheRead" : "cache_read_input_tokens",
+      "compaction" : "isCompactSummary",
+      "content" : "content",
+      "hiddenThinking" : "redacted_thinking",
+      "human" : "human",
+      "id" : "id",
+      "image" : "image",
+      "imageData" : "data",
+      "imageEncoding" : "base64",
+      "imageSource" : "source",
+      "injected" : "isMeta",
+      "inputTokens" : "input_tokens",
+      "interrupted" : "interrupted",
+      "message" : "message",
+      "model" : "model",
+      "noModel" : "<synthetic>",
+      "origin" : "origin",
+      "originKind" : "kind",
+      "outputTokens" : "output_tokens",
+      "patch" : "structuredPatch",
+      "patchLines" : "lines",
+      "patchNewLines" : "newLines",
+      "patchNewStart" : "newStart",
+      "patchOldLines" : "oldLines",
+      "patchOldStart" : "oldStart",
+      "rendered" : "rendered",
+      "renderedRole" : "renderedRole",
+      "requestRef" : "requestRef",
+      "resultExtra" : "toolUseResult",
+      "scheduledTask" : "scheduledTaskId",
+      "text" : "text",
+      "textKey" : "text",
+      "thinking" : "thinking",
+      "thinkingKey" : "thinking",
+      "thinkingTime" : "thinkingDurationMs",
+      "toolError" : "is_error",
+      "toolInput" : "input",
+      "toolName" : "name",
+      "toolReference" : "tool_reference",
+      "toolReferenceName" : "tool_name",
+      "toolResult" : "tool_result",
+      "toolUse" : "tool_use",
+      "toolUseID" : "tool_use_id",
+      "turnOrigin" : "turnOrigin",
+      "usage" : "usage"
+    },
+    "models" : {
+      "access" : "modelAccessCache",
+      "accessAllowed" : "entitled",
+      "accessName" : "apiName",
+      "always" : [
+
+      ],
+      "extraName" : "value",
+      "extraOff" : "disabled",
+      "extras" : "additionalModelOptionsCache",
+      "fullPrefix" : "claude-",
+      "helpOption" : "--model",
+      "never" : [
+
+      ],
+      "shortNames" : [
+        "opus",
+        "sonnet",
+        "haiku"
+      ],
+      "usual" : "model"
+    },
+    "places" : {
+      "liveExtension" : "json",
+      "process" : "claude",
+      "projects" : "projects",
+      "rootNames" : [
+        ".claude"
+      ],
+      "rootPrefixes" : [
+        ".claude-"
+      ],
+      "sessions" : "sessions",
+      "settings" : "settings.json",
+      "state" : ".claude.json",
+      "subagents" : "subagents",
+      "transcriptExtension" : "jsonl",
+      "usualRoot" : ".claude"
+    },
+    "records" : {
+      "assistant" : "assistant",
+      "attachment" : "attachment",
+      "branch" : "gitBranch",
+      "cost" : "cost-state",
+      "costKey" : "totalCostUSD",
+      "cwd" : "cwd",
+      "noBranch" : "HEAD",
+      "pullRequest" : "pr-link",
+      "pullRequestNumber" : "prNumber",
+      "pullRequestURL" : "prUrl",
+      "queue" : "queue-operation",
+      "queueOperation" : "operation",
+      "sessionKeys" : [
+        "sessionId",
+        "session_id"
+      ],
+      "subtype" : "subtype",
+      "summary" : "summary",
+      "summaryKey" : "summary",
+      "system" : "system",
+      "timestamp" : "timestamp",
+      "titles" : [
+        {
+          "key" : "customTitle",
+          "standIn" : false,
+          "type" : "custom-title"
+        },
+        {
+          "key" : "aiTitle",
+          "standIn" : false,
+          "type" : "ai-title"
+        },
+        {
+          "key" : "lastPrompt",
+          "standIn" : true,
+          "type" : "last-prompt"
+        }
+      ],
+      "type" : "type",
+      "user" : "user",
+      "uuid" : "uuid",
+      "version" : "version"
+    },
+    "screen" : {
+      "cursor" : "❯",
+      "hints" : [
+        "esc to cancel",
+        "enter to confirm"
+      ],
+      "lastStep" : "Submit",
+      "lightRule" : "╌",
+      "rule" : "─",
+      "singleLead" : "Ask · ",
+      "started" : "Claude Code v",
+      "stepsLead" : "Ask",
+      "submitRow" : "Submit answers",
+      "submitTitle" : "Submit these answers?",
+      "trustHint" : "enter to confirm",
+      "trustYes" : "Yes, I trust this folder",
+      "typed" : [
+        "type something"
+      ]
+    },
+    "system" : {
+      "apiError" : "api_error",
+      "compacted" : "compact_boundary",
+      "compactedDetail" : "compactMetadata",
+      "content" : "content",
+      "errorDetail" : "error",
+      "errorLevel" : "error",
+      "headings" : {
+        "away_summary" : "Away summary",
+        "local_command" : "Local command"
+      },
+      "hookCount" : "hookCount",
+      "hookErrors" : "hookErrors",
+      "hookStopped" : "preventedContinuation",
+      "hooks" : "stop_hook_summary",
+      "level" : "level",
+      "scheduled" : "scheduled_task_fire",
+      "scheduledPrompt" : "prompt",
+      "tokensAfter" : "postTokens",
+      "tokensBefore" : "preTokens",
+      "trigger" : "trigger",
+      "turn" : "turn_duration",
+      "turnMessages" : "messageCount",
+      "turnTime" : "durationMs"
+    },
+    "tools" : {
+      "command" : "command",
+      "commandPurpose" : "description",
+      "commandTools" : [
+        "Bash"
+      ],
+      "edits" : [
+        {
+          "added" : "new_string",
+          "removed" : "old_string",
+          "tool" : "Edit"
+        },
+        {
+          "added" : "content",
+          "tool" : "Write"
+        }
+      ],
+      "fieldOrder" : [
+        "command",
+        "file_path",
+        "path",
+        "notebook_path",
+        "pattern",
+        "url",
+        "query",
+        "skill",
+        "subagent_type",
+        "description",
+        "prompt",
+        "old_string",
+        "new_string",
+        "content"
+      ],
+      "summaryKeys" : [
+        "file_path",
+        "path",
+        "notebook_path",
+        "pattern",
+        "url",
+        "query",
+        "skill",
+        "description",
+        "subagent_type",
+        "prompt"
+      ]
+    },
+    "trust" : {
+      "accepted" : "hasTrustDialogAccepted",
+      "projects" : "projects"
+    }
+  },
+  "needs" : 1,
+  "note" : "",
+  "openCode" : {
+    "address" : "url",
+    "keys" : {
+      "action" : "action",
+      "active" : "active",
+      "archived" : "archived",
+      "canonical" : "canonical",
+      "command" : "command",
+      "content" : "content",
+      "created" : "created",
+      "directory" : "directory",
+      "error" : "error",
+      "files" : "files",
+      "id" : "id",
+      "idle" : "idle",
+      "input" : "input",
+      "location" : "location",
+      "message" : "message",
+      "model" : "model",
+      "name" : "name",
+      "outcome" : "outcome",
+      "output" : "output",
+      "provider" : "providerID",
+      "resources" : "resources",
+      "save" : "save",
+      "state" : "state",
+      "status" : "status",
+      "text" : "text",
+      "time" : "time",
+      "title" : "title",
+      "type" : "type",
+      "updated" : "updated",
+      "wrap" : "data"
+    },
+    "passingFolders" : [
+      "/private/tmp/",
+      "/tmp/",
+      "/private/var/",
+      "/var/"
+    ],
+    "password" : "password",
+    "paths" : {
+      "active" : "api/session/active",
+      "forms" : "api/session/{id}/form",
+      "messages" : "api/session/{id}/message",
+      "models" : "api/model",
+      "permissions" : "api/session/{id}/permission",
+      "projects" : "api/project",
+      "providers" : "api/provider",
+      "sessions" : "api/session",
+      "usualModel" : "api/model/default"
+    },
+    "process" : "pid",
+    "stateFile" : "service.json",
+    "stateFolder" : "opencode",
+    "summaryKeys" : [
+      "command",
+      "path",
+      "filePath",
+      "file_path",
+      "pattern",
+      "query",
+      "url",
+      "description"
+    ],
+    "words" : {
+      "aborted" : "aborted",
+      "assistant" : "assistant",
+      "failed" : [
+        "error"
+      ],
+      "idle" : "idle",
+      "pending" : [
+        "streaming",
+        "running"
+      ],
+      "reasoning" : "reasoning",
+      "shell" : "shell",
+      "shellFailed" : [
+        "timeout",
+        "killed"
+      ],
+      "shellPending" : [
+        "running"
+      ],
+      "stopped" : "failed",
+      "text" : "text",
+      "tool" : "tool",
+      "user" : "user"
+    }
+  },
+  "schema" : 1,
+  "serial" : 1
+}
